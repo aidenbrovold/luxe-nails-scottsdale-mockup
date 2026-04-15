@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUXE Nails & Spa Scottsdale Demo | AI Booking Website Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#1f1a1f;--plum:#51313f;--rose:#d9869b;--blush:#f6e6e8;--champagne:#f9f4ef;--gold:#c5a46d;--sage:#d8e0d7;--text:#4f4450;--white:#fffaf8}
+body{font-family:'Manrope',sans-serif;background:linear-gradient(180deg,var(--champagne) 0%,#fff 100%);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.hero{min-height:100vh;background:radial-gradient(circle at top right,rgba(217,134,155,.24),transparent 32%),linear-gradient(135deg,#fff7f3 0%,#f6e6e8 45%,#efe5dd 100%);padding:2rem 1.25rem 4rem;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:'';position:absolute;border-radius:999px;filter:blur(2px);opacity:.45}
+.hero:before{width:260px;height:260px;background:rgba(197,164,109,.18);top:-70px;right:-40px}
+.hero:after{width:320px;height:320px;background:rgba(216,224,215,.45);bottom:-120px;left:-90px}
+nav{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.brand{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;color:var(--plum);letter-spacing:.04em}
+.nav-note{font-size:.85rem;text-transform:uppercase;letter-spacing:.16em;color:rgba(81,49,63,.7)}
+.hero-inner{max-width:1120px;margin:4rem auto 0;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.kicker{display:inline-block;background:rgba(255,250,248,.7);border:1px solid rgba(81,49,63,.12);padding:.45rem .8rem;border-radius:999px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);margin-bottom:1.2rem}
+h1{font-family:'Cormorant Garamond',serif;font-size:4.5rem;line-height:.95;color:var(--ink);max-width:650px}
+h1 span{color:var(--rose)}
+.lead{max-width:560px;font-size:1.08rem;margin:1.4rem 0 1.8rem;color:#61535d}
+.cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:1rem 1.5rem;border-radius:999px;font-weight:700;transition:transform .2s ease,box-shadow .2s ease}
+.btn.primary{background:var(--plum);color:var(--white);box-shadow:0 12px 28px rgba(81,49,63,.18)}
+.btn.secondary{background:rgba(255,255,255,.6);border:1px solid rgba(81,49,63,.12);color:var(--plum)}
+.btn:hover{transform:translateY(-2px)}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:620px}
+.metric{background:rgba(255,255,255,.72);backdrop-filter:blur(10px);padding:1rem 1.1rem;border-radius:18px;border:1px solid rgba(81,49,63,.08)}
+.metric strong{display:block;font-size:1.55rem;color:var(--plum);font-family:'Cormorant Garamond',serif}
+.metric span{font-size:.9rem;color:#6c5e68}
+.panel{background:rgba(255,250,248,.82);backdrop-filter:blur(16px);border:1px solid rgba(81,49,63,.12);border-radius:28px;padding:1.4rem;box-shadow:0 20px 48px rgba(81,49,63,.12)}
+.panel-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.panel h2{font-size:1rem;color:var(--plum)}
+.badge{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--rose);background:rgba(217,134,155,.14);padding:.4rem .7rem;border-radius:999px}
+.preview-card{background:linear-gradient(180deg,#fff 0%,#fff7f3 100%);border-radius:22px;padding:1.2rem;margin-bottom:1rem;border:1px solid rgba(81,49,63,.08)}
+.preview-card h3{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--ink);margin-bottom:.3rem}
+.preview-card p{font-size:.95rem;color:#6a5b63}
+.slot-list{display:grid;gap:.75rem;margin-top:1rem}
+.slot{display:flex;justify-content:space-between;align-items:center;padding:.85rem 1rem;border-radius:16px;background:#fff;border:1px solid rgba(81,49,63,.08)}
+.slot small{display:block;color:#8a7a83;text-transform:uppercase;letter-spacing:.08em}
+.slot strong{color:var(--plum)}
+.services,.proof,.booking-strip,.gallery,.footer-cta{padding:5rem 1.25rem}
+.section-wrap{max-width:1120px;margin:0 auto}
+.section-header{max-width:720px;margin-bottom:2.4rem}
+.section-header span{display:inline-block;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;color:var(--rose);margin-bottom:.8rem}
+.section-header h2{font-family:'Cormorant Garamond',serif;font-size:3rem;line-height:1;color:var(--ink);margin-bottom:.8rem}
+.section-header p{color:#6b5e66}
+.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
+.service{background:#fff;border-radius:22px;padding:1.35rem;border:1px solid rgba(81,49,63,.08);min-height:210px;box-shadow:0 14px 30px rgba(80,58,71,.06)}
+.service em{font-size:2rem;display:block;margin-bottom:.7rem}
+.service h3{font-size:1.05rem;color:var(--plum);margin-bottom:.45rem}
+.service p{font-size:.94rem;color:#6d6168}
+.service ul{margin-top:.75rem;padding-left:1rem;color:#6d6168;font-size:.9rem}
+.proof{background:linear-gradient(180deg,#fdf8f4 0%,#fff 100%)}
+.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.proof-card{background:#fff;border-radius:24px;padding:1.6rem;border:1px solid rgba(81,49,63,.08)}
+.proof-card blockquote{font-family:'Cormorant Garamond',serif;font-size:1.8rem;line-height:1.05;color:var(--plum);margin-bottom:1rem}
+.proof-card p{color:#655a61}
+.booking-strip{padding-top:0}
+.strip{max-width:1120px;margin:0 auto;background:linear-gradient(135deg,var(--plum) 0%,#7d4a60 100%);border-radius:30px;padding:2rem 2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;color:#fff}
+.strip h3{font-family:'Cormorant Garamond',serif;font-size:2.35rem;line-height:1}
+.strip p{max-width:680px;color:rgba(255,255,255,.78)}
+.gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:1rem}
+.tile{min-height:220px;border-radius:26px;padding:1.3rem;display:flex;align-items:flex-end;font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:#fff;box-shadow:0 18px 36px rgba(81,49,63,.12)}
+.tile.one{background:linear-gradient(135deg,#8d5269 0%,#d9869b 100%)}
+.tile.two{background:linear-gradient(135deg,#c5a46d 0%,#f1d8ae 100%);color:#4a3521}
+.tile.three{background:linear-gradient(135deg,#8ba293 0%,#dbe7de 100%);color:#314239}
+.footer-cta{padding-top:0}
+.footer-box{max-width:1120px;margin:0 auto;border:1px solid rgba(81,49,63,.1);background:#fff;border-radius:28px;padding:2.2rem;display:flex;justify-content:space-between;gap:1.5rem;align-items:center}
+.footer-box h3{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--ink);line-height:1}
+.footer-box p{max-width:620px;color:#655961}
+.note{font-size:.82rem;color:#866f7b;margin-top:.9rem}
+footer{padding:0 1.25rem 3rem;color:#8a7a83;text-align:center;font-size:.86rem}
+@media(max-width:980px){.hero-inner,.proof-grid,.strip,.footer-box,.gallery-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:3.3rem}.metrics{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:640px){.service-grid,.metrics{grid-template-columns:1fr}.hero{padding-top:1.2rem}.cta-row{flex-direction:column}.btn{width:100%}h1{font-size:2.7rem}.section-header h2{font-size:2.35rem}.strip h3,.footer-box h3{font-size:2rem}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <nav>
+    <div class="brand">LUXE Nails &amp; Spa Scottsdale</div>
+    <div class="nav-note">Demo website mockup</div>
+  </nav>
+  <div class="hero-inner">
+    <div>
+      <div class="kicker">Scottsdale Nail Salon Demo</div>
+      <h1>Luxury nails, softer booking, <span>zero missed calls</span>.</h1>
+      <p class="lead">A polished salon website concept built to show how LUXE Nails &amp; Spa Scottsdale could turn social traffic into real appointments with AI-powered booking, reminder flows, and a cleaner service menu.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:hello@example.com?subject=LUXE%20Nails%20Demo">See the Booking Demo</a>
+        <a class="btn secondary" href="#services">Explore the Service Menu</a>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>24/7</strong><span>booking request capture</span></div>
+        <div class="metric"><strong>2 taps</strong><span>from Instagram to appointment</span></div>
+        <div class="metric"><strong>Less chaos</strong><span>for busy front-desk hours</span></div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-top">
+        <h2>AI appointment assistant</h2>
+        <div class="badge">Demo flow</div>
+      </div>
+      <div class="preview-card">
+        <h3>Book the glow-up.</h3>
+        <p>Clients ask for gel sets, pedicures, or same-week availability. The assistant captures the service, preferred time, and stylist notes automatically.</p>
+      </div>
+      <div class="slot-list">
+        <div class="slot"><div><small>Today</small><strong>3:30 PM</strong></div><span>Gel manicure + chrome</span></div>
+        <div class="slot"><div><small>Tomorrow</small><strong>11:15 AM</strong></div><span>Luxury pedicure</span></div>
+        <div class="slot"><div><small>Saturday</small><strong>1:00 PM</strong></div><span>Full set + nail art</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-wrap">
+    <div class="section-header">
+      <span>Designed to convert</span>
+      <h2>A salon homepage that actually closes bookings.</h2>
+      <p>This concept replaces the usual social-only presence with a proper booking surface, tighter service packaging, and an AI front desk that keeps working after business hours.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service"><em>💅</em><h3>Signature manicures</h3><p>Service cards make it easy to compare classic, gel, dip, and chrome options without digging through social posts.</p><ul><li>Classic polish</li><li>Gel and dip</li><li>Art add-ons</li></ul></div>
+      <div class="service"><em>🫧</em><h3>Pedicure packages</h3><p>Upsell-friendly package blocks give clients a reason to choose premium treatments instead of the cheapest slot.</p><ul><li>Express pedi</li><li>Luxury pedi</li><li>Seasonal extras</li></ul></div>
+      <div class="service"><em>🤖</em><h3>AI booking replies</h3><p>Missed calls, DM follow-up, and after-hours inquiries route into a booking assistant instead of disappearing into voicemail.</p><ul><li>Instant intake</li><li>Appointment reminders</li><li>No-show reduction</li></ul></div>
+      <div class="service"><em>✨</em><h3>Gift cards + loyalty</h3><p>The site can highlight gift bundles, referral perks, and win-back offers for regular clients who drift away.</p><ul><li>Gift packages</li><li>Member perks</li><li>Rebooking prompts</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="section-wrap proof-grid">
+    <div class="proof-card">
+      <blockquote>Most salons do not need more attention. They need less friction between interest and booking.</blockquote>
+      <p>This demo is meant to show a cleaner path from Facebook or Instagram discovery into an actual paid appointment, with service explanations that feel premium instead of improvised.</p>
+    </div>
+    <div class="proof-card">
+      <blockquote>Built for the moments when the front desk is busy and the phone keeps ringing.</blockquote>
+      <p>The AI layer is the real differentiator: missed-call text back, appointment intake, reminder sequences, and follow-up can all sit behind this front-end without making the site feel robotic.</p>
+    </div>
+  </div>
+</section>
+
+<section class="booking-strip">
+  <div class="strip">
+    <div>
+      <h3>From social profile to serious booking engine.</h3>
+      <p>Use this mockup in outreach to show what a Scottsdale salon could look like with modern branding, AI-powered appointment capture, and a smoother client journey.</p>
+    </div>
+    <a class="btn primary" href="mailto:hello@example.com?subject=LUXE%20Nails%20Website%20Mockup">Send Demo Preview</a>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="section-wrap">
+    <div class="section-header">
+      <span>Visual direction</span>
+      <h2>Soft luxury, not generic beauty-template sludge.</h2>
+      <p>The idea here is intentional: elevated type, warmer tones, cleaner booking prompts, and more confidence than a stock-square website.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="tile one">Premium manicure menu</div>
+      <div class="tile two">Gift card push</div>
+      <div class="tile three">After-hours booking capture</div>
+    </div>
+  </div>
+</section>
+
+<section class="footer-cta">
+  <div class="footer-box">
+    <div>
+      <h3>LUXE demo site</h3>
+      <p>This is an unpublished concept mockup created as an outreach/demo asset, not an official live website for the salon. Use it to pitch AI booking, reminders, and modern web presence.</p>
+      <div class="note">Suggested next step: add the real salon phone number, service pricing, staff photos, and live booking workflow once there is client approval.</div>
+    </div>
+    <a class="btn primary" href="mailto:hello@example.com?subject=LUXE%20Nails%20Mockup%20Walkthrough">Request walkthrough</a>
+  </div>
+</section>
+
+<footer>
+  Demo mockup created in the OpenClaw workspace for outbound sales use only.
+</footer>
+</body>
+</html>
